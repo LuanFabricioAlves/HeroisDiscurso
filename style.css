@@ -1,0 +1,189 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+header{
+    background-color: rgb(176, 176, 176);
+    width: 100%;
+    height: 5.3rem;
+}
+
+.container{
+    max-width: 1280px;
+    display: flex;
+    text-align: center;
+}
+
+.logo{
+    max-width: 30rem;
+    display: flex;
+}
+
+.logo h1{
+    font-family: 'Open Sans', sans-serif;
+    color: rgb(22, 20, 20);
+    max-width: 35%;
+    margin: auto 3px;
+}
+
+.logo img{
+    margin: 3px 10px;
+    width: 17%;
+}
+
+ul{
+    display: flex;
+    justify-content: right;
+}
+
+li{
+    padding: 1.5rem 1.5rem 0 0;
+    list-style: none;
+}
+
+li a{
+    font-size: 1.5rem;
+    color: rgb(255, 255, 255);
+}
+
+li a:hover{
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.btn-box{
+    display: flex;
+    position: absolute;
+    right: 2%;
+    text-align: center;
+    justify-content: space-between;
+    margin: 1.2rem 1vw;
+    padding: 2vh;
+    height: 3rem;
+    width: 3rem;
+    background-color: rgba(245, 245, 245, 0.12);
+    border-radius: 50%;
+    overflow: hidden;
+    transition: 1s;
+}
+
+.btn-box input{
+    display: none;
+    outline: 0;
+    background: none;
+    color: rgb(255, 255, 255);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    border: none;
+}
+
+.btn-box:hover{
+    width: 20vw;
+    height: 3rem;
+    border-radius: 50px;
+}
+
+.btn-box:hover > input{
+    display: flex;
+}
+
+.btn-box:hover > .btn-search > .btn-black{
+    display: flex;
+}
+
+.btn-box:hover > .btn-search > .btn-white{
+    display: none;
+}
+
+.btn-search{
+    display: inline-block;
+    text-align: center;
+    position: absolute;
+    top: 25%;
+    right: 10px;
+}
+
+.btn-black,.btn-white{
+    cursor: pointer;
+}
+
+.btn-black{
+    display: none;
+}
+
+.banner{
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    text-align: center;
+    height: 90%;
+    width: 100%;
+}
+
+.banner img{
+    width: 100%;
+    height: 80%;
+}
+
+.banner h1{
+    color:  rgb(0, 0, 0);
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 5vh;
+    text-align: center;
+    background-color: rgba(176, 176, 176, 0.649);
+    display: inline-block;
+    position: absolute;
+    left: 1%;
+    top: 25%;
+    height: 20vh;
+    width: 50vw;
+}
+
+.texto{
+    background-color: blanchedalmond;
+  display: inline;
+  position: absolute;
+  top: 83vh;
+  width: 100%;
+  border: solid 1px black;
+  text-align: center;
+  justify-content: center;
+
+}
+
+.titulo1 h1{
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    font-size: 3rem;
+}
+
+.corpo-texto{
+    width: 90vw;
+    position: relative;
+    text-align: center;
+    left: 6vw;
+    justify-content: space-around;
+}
+
+.corpo-texto p{
+    font-size: 1.1rem;
+    text-align: left;
+    margin: auto 2px;
+    padding: 10px 2px;
+    text-align: justify;
+}
+.agradecimento h2{
+    padding-top: 9vh;
+    padding-bottom: 2vh;
+    padding-right: 3vw;
+    text-align: right;
+
+}
